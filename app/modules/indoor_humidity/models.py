@@ -3,7 +3,7 @@ from datetime import datetime
 
 @dataclass
 class HumidityMeasurement:
-    deviceId: str
+    device_id: str
     type: str
     location: str
     value: float
