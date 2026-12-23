@@ -291,6 +291,10 @@ The complete test suite currently passes:
 
 **46 passed**
 
+### Integration test with ClimateRelay
+
+The API was tested with the provided ClimateRelay application to verify that it can receive actual indoor humidity measurements. The relay successfully sent POST requests to the `/humidity/` endpoint, and the API responded with `HTTP 201 Created`, confirming that the measurements were successfully received and stored in memory.
+
 ## 11. AI Usage
 
 ChatGPT was used as support during the development process.
