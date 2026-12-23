@@ -1,4 +1,3 @@
-
 from app.modules.indoor_humidity.repository import HumidityRepository
 from app.modules.indoor_humidity.service import HumidityService
 from app.modules.indoor_humidity.dependencies import get_humidity_service
